@@ -1,7 +1,7 @@
 <div align="center">
 
-# 👋 ¡Hola! Soy el Ing. Leneker Neil Cedeño Zambrano
-### **Ingeniero de Software | Full-Stack Developer | Sistemas GIS, IA & Tiempo Real**
+#¡Hola! Soy Neil Cedeño 
+### **Ingeniero de Software | Full-Stack Developer**
 
 📍 Guayaquil, Ecuador &nbsp;|&nbsp; 🎓 Ingeniero de Software (Universidad de Guayaquil)
 <br/>
